@@ -1,59 +1,74 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Suraj Mate — Senior MuleSoft Developer | API Integration</title>
-<meta name="description" content="Senior Software Engineer and MuleSoft Certified Developer – Level 1. 150+ integrations, 5 lakh+ transactions daily, Salesforce CDP and full-stack development.">
+<meta name="description" content="Senior Software Engineer, MuleSoft Certified Developer Level 1. 150+ integrations, 5 lakh+ transactions daily, Salesforce CDP, full-stack.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0b1220;--card:#121c30;--text:#eef2f8;--muted:#a9b6c9;--accent:#2dd4bf;--accent2:#38bdf8}
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(900px 500px at 80% -10%,#164e63,transparent),var(--bg);color:var(--text);line-height:1.6}
-.wrap{max-width:1040px;margin:auto;padding:48px 22px 64px}
-.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:13px}
-h1{font-size:clamp(38px,6vw,64px);line-height:1.05;margin:10px 0}h2{font-size:30px;margin:0 0 16px}h3{margin:0 0 8px}
-.lead{font-size:20px;color:var(--muted);max-width:760px}
-.btn{display:inline-block;padding:12px 20px;border-radius:999px;background:var(--accent);color:#04201b;font-weight:700;text-decoration:none;margin:8px 8px 0 0}
-.btn.ghost{background:transparent;color:var(--text);border:1px solid #35507a}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin:36px 0}
-.card{background:rgba(18,28,48,.88);border:1px solid #22365a;border-radius:18px;padding:22px}
-.num{font-size:34px;font-weight:800;color:var(--accent2)}
-section{margin-top:44px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-p,li{color:var(--muted)}ul{padding-left:20px}.tag{display:inline-block;background:#16263f;border:1px solid #2a456e;padding:6px 12px;border-radius:999px;margin:4px 4px 0 0;font-size:14px}
-footer{color:var(--muted);border-top:1px solid #22365a;margin-top:52px;padding-top:22px}
-a{color:var(--accent)}
-</style></head><body><main class="wrap">
-<div class="eyebrow">Senior Software Engineer · MuleSoft Certified Developer – Level 1</div>
-<h1>Suraj Mate</h1>
-<p class="lead">I design and build enterprise API integrations with MuleSoft — and full-stack applications with Java, Node.js, Angular and React. 5+ years turning complex systems into reliable, secure APIs.</p>
-<a class="btn" href="mailto:matesuraj8@gmail.com">Work with me</a>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:#070d1a;color:#eef2f8;line-height:1.65;overflow-x:hidden}
+.glow{position:fixed;inset:0;pointer-events:none;background:radial-gradient(700px 400px at 85% -5%,rgba(45,212,191,.25),transparent 60%),radial-gradient(600px 400px at 0% 30%,rgba(56,189,248,.18),transparent 60%),radial-gradient(500px 300px at 50% 110%,rgba(167,139,250,.15),transparent 60%)}
+nav{position:sticky;top:0;backdrop-filter:blur(14px);background:rgba(7,13,26,.75);border-bottom:1px solid rgba(255,255,255,.08);z-index:10}
+nav .in{max-width:1100px;margin:auto;padding:14px 22px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:"Space Grotesk";font-weight:700;font-size:20px}.logo span{color:#2dd4bf}
+nav a{color:#a9b6c9;text-decoration:none;margin-left:22px;font-size:15px}nav a:hover{color:#2dd4bf}
+.wrap{max-width:1100px;margin:auto;padding:0 22px 70px;position:relative}
+.hero{padding:90px 0 50px;text-align:left}
+.badge{display:inline-block;padding:7px 16px;border:1px solid rgba(45,212,191,.5);border-radius:999px;color:#2dd4bf;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;background:rgba(45,212,191,.08)}
+h1{font-family:"Space Grotesk";font-size:clamp(44px,7vw,76px);line-height:1.02;margin:22px 0 14px}
+.grad{background:linear-gradient(90deg,#2dd4bf,#38bdf8,#a78bfa);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:20px;color:#a9b6c9;max-width:780px}
+.btn{display:inline-block;padding:14px 28px;border-radius:999px;background:linear-gradient(90deg,#2dd4bf,#38bdf8);color:#04201b;font-weight:800;text-decoration:none;margin:26px 10px 0 0;transition:.25s;box-shadow:0 8px 30px rgba(45,212,191,.35)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 14px 40px rgba(45,212,191,.5)}
+.btn.ghost{background:transparent;color:#eef2f8;border:1px solid #35507a;box-shadow:none}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin:50px 0}
+.card{background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:26px;transition:.3s}
+.card:hover{transform:translateY(-5px);border-color:rgba(45,212,191,.55);box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.num{font-family:"Space Grotesk";font-size:40px;font-weight:700;background:linear-gradient(90deg,#2dd4bf,#38bdf8);-webkit-background-clip:text;background-clip:text;color:transparent}
+section{margin-top:64px}h2{font-family:"Space Grotesk";font-size:34px;margin-bottom:8px}
+.sub{color:#a9b6c9;margin-bottom:26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.icon{font-size:30px;margin-bottom:12px}h3{margin-bottom:8px;font-size:19px}
+p,li{color:#a9b6c9}.when{color:#2dd4bf;font-weight:600;font-size:14px}
+.tag{display:inline-block;background:rgba(56,189,248,.1);border:1px solid rgba(56,189,248,.35);color:#bae6fd;padding:8px 16px;border-radius:999px;margin:5px 5px 0 0;font-size:14px;transition:.2s}
+.tag:hover{background:rgba(45,212,191,.25);transform:scale(1.05)}
+.cta{text-align:center;background:linear-gradient(140deg,rgba(45,212,191,.16),rgba(167,139,250,.16));border:1px solid rgba(45,212,191,.4);border-radius:26px;padding:52px 26px}
+footer{color:#7c8aa0;border-top:1px solid rgba(255,255,255,.08);margin-top:60px;padding-top:24px;text-align:center}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s}.reveal.on{opacity:1;transform:none}
+@media(max-width:640px){nav .links{display:none}.hero{padding-top:56px}}
+</style></head><body><div class="glow"></div>
+<nav><div class="in"><div class="logo">Suraj<span>.</span>Mate</div><div class="links"><a href="#work">What I Do</a><a href="#exp">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
+<main class="wrap">
+<div class="hero reveal">
+<span class="badge">● Available for freelance & contract work</span>
+<h1>Hi, I'm Suraj Mate.<br>I build <span class="grad">APIs that don't break.</span></h1>
+<p class="lead">Senior Software Engineer & <strong>MuleSoft Certified Developer – Level 1</strong> with 5+ years in enterprise integration and full-stack development. I turn complex systems into reliable, secure APIs — at serious scale.</p>
+<a class="btn" href="mailto:matesuraj8@gmail.com">Work With Me →</a>
 <a class="btn ghost" href="https://www.linkedin.com/in/suraj-mate-308754176">LinkedIn</a>
 <a class="btn ghost" href="https://github.com/Surajmate">GitHub</a>
-
-<div class="stats">
-<div class="card"><div class="num">150+</div><p>Integrations delivered</p></div>
-<div class="card"><div class="num">5 lakh+</div><p>Transactions processed daily</p></div>
-<div class="card"><div class="num">40</div><p>Salesforce CDP ingestion streams integrated with MuleSoft</p></div>
-<div class="card"><div class="num">4–6</div><p>Developers led and mentored</p></div>
 </div>
-
-<section><h2>What I do</h2><div class="grid">
-<div class="card"><h3>MuleSoft API Integration</h3><p>API-led architecture on Anypoint Platform — design, build, secure and monitor integrations that stay up under real production load.</p></div>
-<div class="card"><h3>Salesforce Integration</h3><p>Salesforce CDP ingestion and GraphQL-based data integration with MuleSoft, built for scale and clean data flow.</p></div>
-<div class="card"><h3>Full-Stack Development</h3><p>Java and Node.js backends with Angular and React frontends — HR systems, e-commerce and enterprise web apps.</p></div>
+<div class="stats reveal">
+<div class="card"><div class="num">150+</div><p>Integrations delivered</p></div>
+<div class="card"><div class="num">5 Lakh+</div><p>Transactions processed daily</p></div>
+<div class="card"><div class="num">40</div><p>Salesforce CDP streams integrated</p></div>
+<div class="card"><div class="num">99.9%</div><p>Uptime on production gateways</p></div>
+</div>
+<section id="work" class="reveal"><h2>What I Do</h2><p class="sub">Integration first, full-stack when you need the whole product.</p><div class="grid">
+<div class="card"><div class="icon">🔗</div><h3>MuleSoft API Integration</h3><p>API-led architecture on Anypoint Platform — design, build, secure and monitor integrations that stay up under real production load.</p></div>
+<div class="card"><div class="icon">☁️</div><h3>Salesforce Integration</h3><p>Salesforce CDP ingestion (40 streams) and GraphQL-based data integration with MuleSoft, built for scale and clean data flow.</p></div>
+<div class="card"><div class="icon">💻</div><h3>Full-Stack Development</h3><p>Java & Node.js backends with Angular & React frontends — HR systems, e-commerce and enterprise web apps.</p></div>
 </div></section>
-
-<section><h2>Experience</h2><div class="grid">
-<div class="card"><h3>Senior Software Engineer — Prevoyance IT Solutions</h3><p><strong>Apr 2025 – Present · Nagpur</strong></p><p>Leading Bajaj Auto gateway integration modernisation with MuleSoft API-led architecture, OAuth 2.0 / IP / client policies, custom authorisation framework, monitoring dashboards and a custom Parquet Reader Connector.</p></div>
-<div class="card"><h3>Senior Software Engineer — Velociter Solutions</h3><p><strong>May 2024 – Mar 2025 · Nagpur</strong></p><p>Enterprise web applications with React and Node.js; Jenkins CI/CD cutting release cycles from 2 days to 2 hours.</p></div>
-<div class="card"><h3>Angular Developer &amp; MuleSoft Integration Specialist — Prevoyance Technologies</h3><p><strong>Jun 2021 – Apr 2024 · Nagpur</strong></p><p>Owned end-to-end delivery of 150+ MuleSoft integrations processing 5 lakh+ transactions daily, with RAML/REST APIs between manufacturing units and vendors.</p></div>
-<div class="card"><h3>Angular Developer — AnkHub Technology Services</h3><p><strong>May 2020 – May 2021</strong></p><p>HR management system for 500+ employees, gym CRM, and the Bazar24 e-commerce app with 2,000+ active customers.</p></div>
+<section id="exp" class="reveal"><h2>Experience</h2><p class="sub">5+ years, 4 companies, one theme: systems that talk to each other.</p><div class="grid">
+<div class="card"><p class="when">Apr 2025 – Present · Nagpur</p><h3>Senior Software Engineer — Prevoyance IT Solutions</h3><p>Leading Bajaj Auto gateway integration modernisation with MuleSoft API-led architecture, OAuth 2.0 / IP / client policies, custom authorisation framework, monitoring dashboards and a custom Parquet Reader Connector. Mentoring a team of 4–6.</p></div>
+<div class="card"><p class="when">May 2024 – Mar 2025 · Nagpur</p><h3>Senior Software Engineer — Velociter Solutions</h3><p>Enterprise web applications with React & Node.js; Jenkins CI/CD cutting release cycles from 2 days to 2 hours.</p></div>
+<div class="card"><p class="when">Jun 2021 – Apr 2024 · Nagpur</p><h3>Angular Developer & MuleSoft Specialist — Prevoyance Technologies</h3><p>Owned end-to-end delivery of 150+ MuleSoft integrations processing 5 lakh+ transactions daily, with RAML/REST APIs between manufacturing units and vendors.</p></div>
+<div class="card"><p class="when">May 2020 – May 2021</p><h3>Angular Developer — AnkHub Technology Services</h3><p>HR management system for 500+ employees, gym CRM, and the Bazar24 e-commerce app with 2,000+ active customers.</p></div>
 </div></section>
-
-<section><h2>Skills</h2>
-<span class="tag">MuleSoft Anypoint</span><span class="tag">DataWeave</span><span class="tag">API Manager</span><span class="tag">REST / RAML</span><span class="tag">API-led Connectivity</span><span class="tag">Salesforce CDP</span><span class="tag">GraphQL</span><span class="tag">Java</span><span class="tag">Node.js</span><span class="tag">Angular</span><span class="tag">React</span><span class="tag">Jenkins</span><span class="tag">Git</span><span class="tag">Agile / Scrum</span>
+<section id="skills" class="reveal"><h2>Skills</h2><p class="sub">The toolbox behind the numbers.</p>
+<span class="tag">MuleSoft Anypoint</span><span class="tag">DataWeave</span><span class="tag">API Manager</span><span class="tag">REST / RAML</span><span class="tag">API-led Connectivity</span><span class="tag">Salesforce CDP</span><span class="tag">GraphQL</span><span class="tag">Java</span><span class="tag">Node.js</span><span class="tag">Angular</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Jenkins</span><span class="tag">Git</span><span class="tag">Agile / Scrum</span>
 </section>
-
-<section><h2>Education</h2><div class="card"><h3>B.Tech, Computer Science &amp; Engineering</h3><p>G.H. Raisoni University · Graduated 2021</p></div></section>
-
-<section><h2>Let's build something reliable</h2><p>Available for part-time freelance and contract MuleSoft / API integration work.</p>
+<section class="reveal"><h2>Education</h2><div class="card"><h3>🎓 B.Tech, Computer Science & Engineering</h3><p>G.H. Raisoni University · Graduated 2021</p></div></section>
+<section id="contact" class="cta reveal"><h2>Let's build something reliable 🚀</h2><p>Available for part-time freelance & contract MuleSoft / API integration work.</p>
 <a class="btn" href="mailto:matesuraj8@gmail.com">matesuraj8@gmail.com</a></section>
-
-<footer>© 2026 Suraj Mate · Madhya Pradesh, India</footer>
-</main></body></html>
+<footer>© 2026 Suraj Mate · Nagpur, India · Built with ❤️ and clean APIs</footer>
+</main>
+<script>const o=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('on')),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>o.observe(el))</script>
+</body></html>
