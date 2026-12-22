@@ -60,12 +60,17 @@ footer{color:#7c8aa0;border-top:1px solid rgba(255,255,255,.08);margin-top:64px;
 .close{position:sticky;top:14px;float:right;margin:14px 14px 0 0;background:rgba(4,20,18,.85);color:#5eead4;border:1px solid rgba(45,212,191,.5);width:40px;height:40px;border-radius:50%;font-size:19px;cursor:pointer;z-index:2}
 .result{background:rgba(45,212,191,.1);border:1px solid rgba(45,212,191,.4);border-radius:14px;padding:15px 19px;color:#99f6e4;font-weight:600;margin-top:22px}
 @media(max-width:640px){nav .links{display:none}.hero{padding-top:58px}.samples{grid-template-columns:1fr}.modal-body{padding:24px 22px 30px}}
+h1{min-height:3.1em}
+.type-cursor{display:inline-block;width:.075em;height:.92em;margin-left:.07em;vertical-align:-.1em;background:linear-gradient(180deg,#2dd4bf,#38bdf8);border-radius:2px;animation:typeBlink 1.05s steps(1) infinite}
+@keyframes typeBlink{0%,55%{opacity:1}56%,100%{opacity:0}}
+@media(max-width:640px){h1{font-size:clamp(34px,10.5vw,44px)}}
+@media(prefers-reduced-motion:reduce){.type-cursor{display:none;animation:none}}
 </style></head><body><div class="glow"></div>
 <nav><div class="in"><div class="logo">Suraj<span>.</span>Mate</div><div class="links"><a href="#work">What I Do</a><a href="#samples">Work Samples</a><a href="#exp">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
 <main class="wrap">
 <div class="hero reveal">
 <span class="badge">● Available for freelance &amp; contract work</span>
-<h1>Hi, I'm Suraj Mate.<br>I build <span class="grad">APIs that don't break.</span></h1>
+<h1 aria-label="Hi, I'm Suraj Mate. I build APIs that don't break.">Hi, I'm <span class="type-wrap" aria-hidden="true"><span class="type-text grad" id="typeText">Suraj Mate</span><span class="type-cursor"></span></span><br>I build <span class="grad">APIs that don't break.</span></h1>
 <p class="lead">Senior Software Engineer &amp; <strong>MuleSoft Certified Developer – Level 1</strong> with 5+ years in enterprise integration and full-stack development. I turn complex systems into reliable, secure APIs — at serious scale.</p>
 <a class="btn" href="mailto:matesuraj8@gmail.com">Work With Me →</a>
 <a class="btn ghost" href="#samples">See Work Samples</a>
@@ -307,5 +312,39 @@ function filterSamples(cat,btn){document.querySelectorAll('.chip').forEach(c=>c.
 document.querySelectorAll('.sample').forEach(el=>{el.style.display=(cat==='All'||el.dataset.cat===cat)?'flex':'none';});}
 const o=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('on')),{threshold:.08});
 document.querySelectorAll('.reveal').forEach(el=>o.observe(el));
+</script>
+<script>
+(function(){
+var titles=["Suraj Mate","a Senior Software Engineer","a MuleSoft Certified Developer","an API Integration Specialist","a Full-Stack Developer"];
+var el=document.getElementById('typeText');if(!el)return;
+var h1=el.closest('h1');
+function reserve(){
+  if(!h1)return;
+  var clone=h1.cloneNode(true);
+  clone.removeAttribute('aria-label');
+  clone.style.cssText='position:absolute;visibility:hidden;pointer-events:none;left:0;top:0;margin:0;min-height:0;width:'+h1.offsetWidth+'px';
+  var ct=clone.querySelector('.type-text');
+  var longest=titles.reduce(function(a,b){return b.length>a.length?b:a;});
+  if(ct)ct.textContent=longest;
+  h1.parentNode.appendChild(clone);
+  var h=clone.offsetHeight;
+  clone.remove();
+  if(h)h1.style.minHeight=h+'px';
+}
+reserve();
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(reserve);
+var rz;window.addEventListener('resize',function(){clearTimeout(rz);rz=setTimeout(reserve,150);});
+if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent='Suraj Mate';return;}
+var ti=0,ci=titles[0].length,deleting=false;
+function tick(){
+  var word=titles[ti],delay;
+  if(!deleting&&ci===word.length){deleting=true;delay=ti===0?2100:1700;}
+  else if(deleting&&ci===0){deleting=false;ti=(ti+1)%titles.length;delay=380;}
+  else if(deleting){ci--;el.textContent=word.slice(0,ci);delay=42;}
+  else{ci++;el.textContent=titles[ti].slice(0,ci);delay=78;}
+  setTimeout(tick,delay);
+}
+setTimeout(tick,600);
+})();
 </script>
 </body></html>
