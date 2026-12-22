@@ -31,7 +31,8 @@ section{margin-top:72px}h2{font-family:"Space Grotesk";font-size:36px;margin-bot
 .tag:hover{background:rgba(45,212,191,.25);transform:scale(1.05)}
 .tag.sm{padding:4px 11px;font-size:12px}
 .filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
-.chip{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.16);color:#cbd5e1;padding:9px 19px;border-radius:999px;cursor:pointer;font-size:14px;font-weight:600;transition:.2s}
+button{font:inherit}
+.chip{display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.16);color:#cbd5e1;padding:9px 19px;border-radius:999px;cursor:pointer;font-size:14px;font-weight:600;line-height:1.2;transition:.2s}
 .chip:hover{border-color:#2dd4bf;color:#2dd4bf}.chip.on{background:linear-gradient(90deg,#2dd4bf,#38bdf8);color:#04201b;border-color:transparent}
 .samples{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:22px}
 .sample{background:linear-gradient(165deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.1);border-radius:22px;overflow:hidden;transition:.35s;display:flex;flex-direction:column}
@@ -41,13 +42,38 @@ section{margin-top:72px}h2{font-family:"Space Grotesk";font-size:36px;margin-bot
 .sample:hover .shot img{transform:scale(1.045)}
 .shot-badge{position:absolute;top:14px;left:14px;background:rgba(4,20,18,.82);color:#5eead4;border:1px solid rgba(45,212,191,.55);padding:5px 13px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;backdrop-filter:blur(6px)}
 .sample-body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.sample-body h3{line-height:1.3;min-height:2.6em;margin-bottom:0}
+.sample-body>div:not(.sample-actions){display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start;min-height:62px}
+.sample-body .tag.sm{margin:0;display:inline-flex;align-items:center}
 .sample-body p{font-size:15px;flex:1}
-.sample-actions{display:flex;gap:10px;margin-top:8px;flex-wrap:wrap}
-.mini{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:#eef2f8;padding:10px 19px;border-radius:999px;cursor:pointer;font-size:14px;font-weight:700;text-decoration:none;transition:.2s}
-.mini:hover{border-color:#2dd4bf;color:#2dd4bf}
+.sample-actions{display:flex;gap:10px;margin-top:auto;padding-top:8px;flex-wrap:nowrap}
+.mini{flex:1 1 0;display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:#eef2f8;padding:10px 8px;border-radius:999px;cursor:pointer;font-size:13.5px;font-weight:700;line-height:1.2;text-align:center;text-decoration:none;white-space:nowrap;transition:.2s}
+.mini:hover{border-color:#2dd4bf;color:#2dd4bf;transform:translateY(-2px)}
+.mini:active{transform:translateY(0)}
+.mini:focus-visible,.chip:focus-visible,.btn:focus-visible,.shot:focus-visible,.close:focus-visible{outline:2px solid #2dd4bf;outline-offset:3px}
 .mini.live{background:linear-gradient(90deg,#2dd4bf,#38bdf8);color:#04201b;border-color:transparent}
 .mini.live:hover{color:#04201b;transform:translateY(-2px)}
-.cta{text-align:center;background:linear-gradient(140deg,rgba(45,212,191,.16),rgba(167,139,250,.16));border:1px solid rgba(45,212,191,.4);border-radius:28px;padding:56px 28px}
+.cta{position:relative;overflow:hidden;text-align:center;background:linear-gradient(140deg,rgba(45,212,191,.16),rgba(56,189,248,.1) 45%,rgba(167,139,250,.16));border:1px solid rgba(45,212,191,.4);border-radius:28px;padding:64px 40px;box-shadow:0 30px 70px rgba(0,0,0,.35)}
+.cta:before{content:"";position:absolute;inset:-40% -10% auto;height:320px;background:radial-gradient(closest-side,rgba(45,212,191,.28),transparent);pointer-events:none}
+.cta>*{position:relative}
+.cta h2{font-size:clamp(32px,4.5vw,44px);margin:20px 0 12px}
+.cta .contact-lead{max-width:680px;margin:0 auto;color:#c3cede;font-size:17.5px}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:38px 0 26px;text-align:left}
+.contact-card{display:flex;flex-direction:column;gap:8px;background:rgba(6,11,22,.55);border:1px solid rgba(255,255,255,.13);border-radius:20px;padding:24px;transition:.25s}
+.contact-card:hover{transform:translateY(-4px);border-color:rgba(45,212,191,.6);box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.contact-icon{width:46px;height:46px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,rgba(45,212,191,.25),rgba(56,189,248,.25));border:1px solid rgba(45,212,191,.45);color:#5eead4}
+.contact-icon svg{width:22px;height:22px;fill:currentColor}
+.contact-card h3{margin:6px 0 0;font-size:18px}
+.contact-card p{font-size:14.5px;flex:1}
+.contact-card .contact-value{color:#eef2f8;font-weight:700;word-break:break-all}
+.contact-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;margin-top:10px;padding:12px 20px;border-radius:999px;background:linear-gradient(90deg,#2dd4bf,#38bdf8);color:#04201b;font-weight:800;text-decoration:none;transition:.25s}
+.contact-btn:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(45,212,191,.4)}
+.contact-btn.ghost{background:transparent;color:#eef2f8;border:1px solid #35507a}
+.contact-btn.ghost:hover{border-color:#2dd4bf;color:#2dd4bf;box-shadow:none}
+.contact-meta{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;color:#a9b6c9;font-size:14.5px;font-weight:600}
+.contact-meta span{display:inline-flex;align-items:center;gap:8px}
+.contact-meta i{width:7px;height:7px;border-radius:50%;background:#2dd4bf;display:inline-block}
+@media(max-width:860px){.contact-grid{grid-template-columns:1fr}.cta{padding:48px 24px}}
 footer{color:#7c8aa0;border-top:1px solid rgba(255,255,255,.08);margin-top:64px;padding-top:26px;text-align:center}
 .reveal{opacity:0;transform:translateY(26px);transition:.7s}.reveal.on{opacity:1;transform:none}
 .modal{position:fixed;inset:0;background:rgba(3,7,15,.82);backdrop-filter:blur(8px);z-index:50;display:none;align-items:center;justify-content:center;padding:20px}
@@ -59,7 +85,10 @@ footer{color:#7c8aa0;border-top:1px solid rgba(255,255,255,.08);margin-top:64px;
 .modal-body h4{color:#2dd4bf;font-size:13px;letter-spacing:.09em;text-transform:uppercase;margin:22px 0 6px}
 .close{position:sticky;top:14px;float:right;margin:14px 14px 0 0;background:rgba(4,20,18,.85);color:#5eead4;border:1px solid rgba(45,212,191,.5);width:40px;height:40px;border-radius:50%;font-size:19px;cursor:pointer;z-index:2}
 .result{background:rgba(45,212,191,.1);border:1px solid rgba(45,212,191,.4);border-radius:14px;padding:15px 19px;color:#99f6e4;font-weight:600;margin-top:22px}
+.modal-actions{display:flex;gap:12px;margin-top:24px;flex-wrap:wrap}
+.modal-actions .btn{flex:1 1 200px;margin:0;display:inline-flex;align-items:center;justify-content:center;min-height:52px;text-align:center}
 @media(max-width:640px){nav .links{display:none}.hero{padding-top:58px}.samples{grid-template-columns:1fr}.modal-body{padding:24px 22px 30px}}
+@media(max-width:400px){.sample-body{padding:20px 18px 20px}.sample-actions{gap:8px}.mini{font-size:12.5px;padding:9px 4px}}
 h1{min-height:3.1em}
 .type-cursor{display:inline-block;width:.075em;height:.92em;margin-left:.07em;vertical-align:-.1em;background:linear-gradient(180deg,#2dd4bf,#38bdf8);border-radius:2px;animation:typeBlink 1.05s steps(1) infinite}
 @keyframes typeBlink{0%,55%{opacity:1}56%,100%{opacity:0}}
@@ -107,7 +136,7 @@ h1{min-height:3.1em}
   <div class="sample-body">
     <h3>Bajaj Auto API Gateway Integrations</h3><p>150+ integrations on Anypoint Platform handling 5 lakh+ transactions every day.</p>
     <div><span class="tag sm">MuleSoft Anypoint</span><span class="tag sm">API Manager</span><span class="tag sm">RAML</span></div>
-    <div class="sample-actions"><button class="mini" onclick="openModal(0)">View Details</button></div>
+    <div class="sample-actions"><button class="mini" onclick="openModal(0)">Details</button></div>
   </div>
 </article>
 <article class="sample reveal" data-cat="MuleSoft">
@@ -118,7 +147,7 @@ h1{min-height:3.1em}
   <div class="sample-body">
     <h3>Salesforce CDP — 40 Ingestion Streams</h3><p>Forty data ingestion streams feeding Salesforce CDP through MuleSoft.</p>
     <div><span class="tag sm">Salesforce CDP</span><span class="tag sm">MuleSoft</span><span class="tag sm">DataWeave</span></div>
-    <div class="sample-actions"><button class="mini" onclick="openModal(1)">View Details</button></div>
+    <div class="sample-actions"><button class="mini" onclick="openModal(1)">Details</button></div>
   </div>
 </article>
 <article class="sample reveal" data-cat="API">
@@ -129,7 +158,7 @@ h1{min-height:3.1em}
   <div class="sample-body">
     <h3>Salesforce GraphQL Integration</h3><p>Fetching exactly the Salesforce data consumers need — no over-fetching.</p>
     <div><span class="tag sm">GraphQL</span><span class="tag sm">Salesforce</span><span class="tag sm">MuleSoft</span></div>
-    <div class="sample-actions"><button class="mini" onclick="openModal(2)">View Details</button></div>
+    <div class="sample-actions"><button class="mini" onclick="openModal(2)">Details</button></div>
   </div>
 </article>
 <article class="sample reveal" data-cat="MuleSoft">
@@ -140,7 +169,7 @@ h1{min-height:3.1em}
   <div class="sample-body">
     <h3>Custom Parquet Reader Connector</h3><p>A purpose-built MuleSoft connector for reading Parquet files in flows.</p>
     <div><span class="tag sm">MuleSoft SDK</span><span class="tag sm">Java</span><span class="tag sm">Parquet</span></div>
-    <div class="sample-actions"><button class="mini" onclick="openModal(3)">View Details</button></div>
+    <div class="sample-actions"><button class="mini" onclick="openModal(3)">Details</button></div>
   </div>
 </article>
 <article class="sample reveal" data-cat="API">
@@ -151,7 +180,7 @@ h1{min-height:3.1em}
   <div class="sample-body">
     <h3>Custom Authorisation Framework</h3><p>Consistent authorisation across the whole API estate.</p>
     <div><span class="tag sm">OAuth 2.0</span><span class="tag sm">API Manager Policies</span><span class="tag sm">IP Whitelisting</span></div>
-    <div class="sample-actions"><button class="mini" onclick="openModal(4)">View Details</button></div>
+    <div class="sample-actions"><button class="mini" onclick="openModal(4)">Details</button></div>
   </div>
 </article>
 <article class="sample reveal" data-cat="MuleSoft">
@@ -162,7 +191,7 @@ h1{min-height:3.1em}
   <div class="sample-body">
     <h3>DataWeave Transformation Patterns</h3><p>Edit a payload, run the transform, see the DataWeave behind it.</p>
     <div><span class="tag sm">DataWeave 2.0</span><span class="tag sm">MuleSoft</span><span class="tag sm">JSON / XML / CSV</span></div>
-    <div class="sample-actions"><button class="mini" onclick="openModal(5)">View Details</button><a class="mini live" href="https://dataweave-playground-demo.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a class="mini" href="https://github.com/Surajmate/dataweave-playground-demo" target="_blank" rel="noopener">GitHub ↗</a></div>
+    <div class="sample-actions"><button class="mini" onclick="openModal(5)">Details</button><a class="mini live" href="https://dataweave-playground-demo.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a class="mini" href="https://github.com/Surajmate/dataweave-playground-demo" target="_blank" rel="noopener">GitHub ↗</a></div>
   </div>
 </article>
 <article class="sample reveal" data-cat="API">
@@ -173,7 +202,7 @@ h1{min-height:3.1em}
   <div class="sample-body">
     <h3>RAML API Design</h3><p>Design-first REST contracts consumers can build against from day one.</p>
     <div><span class="tag sm">RAML 1.0</span><span class="tag sm">REST</span><span class="tag sm">API Designer</span></div>
-    <div class="sample-actions"><button class="mini" onclick="openModal(6)">View Details</button><a class="mini live" href="https://raml-api-design-demo.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a class="mini" href="https://github.com/Surajmate/raml-api-design-demo" target="_blank" rel="noopener">GitHub ↗</a></div>
+    <div class="sample-actions"><button class="mini" onclick="openModal(6)">Details</button><a class="mini live" href="https://raml-api-design-demo.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a class="mini" href="https://github.com/Surajmate/raml-api-design-demo" target="_blank" rel="noopener">GitHub ↗</a></div>
   </div>
 </article>
 <article class="sample reveal" data-cat="MuleSoft">
@@ -184,7 +213,7 @@ h1{min-height:3.1em}
   <div class="sample-body">
     <h3>API-Led Architecture</h3><p>System, Process and Experience APIs — the three-layer model.</p>
     <div><span class="tag sm">API-Led Connectivity</span><span class="tag sm">Anypoint Platform</span><span class="tag sm">Reuse &amp; Governance</span></div>
-    <div class="sample-actions"><button class="mini" onclick="openModal(7)">View Details</button><a class="mini live" href="https://api-led-architecture-demo.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a class="mini" href="https://github.com/Surajmate/api-led-architecture-demo" target="_blank" rel="noopener">GitHub ↗</a></div>
+    <div class="sample-actions"><button class="mini" onclick="openModal(7)">Details</button><a class="mini live" href="https://api-led-architecture-demo.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a class="mini" href="https://github.com/Surajmate/api-led-architecture-demo" target="_blank" rel="noopener">GitHub ↗</a></div>
   </div>
 </article>
 <article class="sample reveal" data-cat="DevOps">
@@ -195,7 +224,7 @@ h1{min-height:3.1em}
   <div class="sample-body">
     <h3>Monitoring Dashboards &amp; Error Handling</h3><p>Health, throughput and error rate for every integration — at a glance.</p>
     <div><span class="tag sm">Monitoring</span><span class="tag sm">Alerting</span><span class="tag sm">Retry / Dead-Letter</span></div>
-    <div class="sample-actions"><button class="mini" onclick="openModal(8)">View Details</button><a class="mini live" href="https://api-monitoring-dashboard-demo.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a class="mini" href="https://github.com/Surajmate/api-monitoring-dashboard-demo" target="_blank" rel="noopener">GitHub ↗</a></div>
+    <div class="sample-actions"><button class="mini" onclick="openModal(8)">Details</button><a class="mini live" href="https://api-monitoring-dashboard-demo.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a class="mini" href="https://github.com/Surajmate/api-monitoring-dashboard-demo" target="_blank" rel="noopener">GitHub ↗</a></div>
   </div>
 </article>
 <article class="sample reveal" data-cat="Full-Stack">
@@ -206,7 +235,7 @@ h1{min-height:3.1em}
   <div class="sample-body">
     <h3>Java + Angular Full-Stack Applications</h3><p>Enterprise web apps: Java services behind Angular frontends.</p>
     <div><span class="tag sm">Java</span><span class="tag sm">Angular</span><span class="tag sm">TypeScript</span></div>
-    <div class="sample-actions"><button class="mini" onclick="openModal(9)">View Details</button></div>
+    <div class="sample-actions"><button class="mini" onclick="openModal(9)">Details</button></div>
   </div>
 </article>
 <article class="sample reveal" data-cat="Full-Stack">
@@ -217,7 +246,7 @@ h1{min-height:3.1em}
   <div class="sample-body">
     <h3>Node.js REST API</h3><p>A real Node.js REST API running live — call it from the page.</p>
     <div><span class="tag sm">Node.js</span><span class="tag sm">REST</span><span class="tag sm">Serverless</span></div>
-    <div class="sample-actions"><button class="mini" onclick="openModal(10)">View Details</button><a class="mini live" href="https://nodejs-rest-api-demo.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a class="mini" href="https://github.com/Surajmate/nodejs-rest-api-demo" target="_blank" rel="noopener">GitHub ↗</a></div>
+    <div class="sample-actions"><button class="mini" onclick="openModal(10)">Details</button><a class="mini live" href="https://nodejs-rest-api-demo.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a class="mini" href="https://github.com/Surajmate/nodejs-rest-api-demo" target="_blank" rel="noopener">GitHub ↗</a></div>
   </div>
 </article>
 <article class="sample reveal" data-cat="Full-Stack">
@@ -228,7 +257,7 @@ h1{min-height:3.1em}
   <div class="sample-body">
     <h3>React Dashboard Interfaces</h3><p>Data-heavy dashboards that stay fast and readable.</p>
     <div><span class="tag sm">React</span><span class="tag sm">JavaScript</span><span class="tag sm">REST APIs</span></div>
-    <div class="sample-actions"><button class="mini" onclick="openModal(11)">View Details</button></div>
+    <div class="sample-actions"><button class="mini" onclick="openModal(11)">Details</button></div>
   </div>
 </article>
 <article class="sample reveal" data-cat="DevOps">
@@ -239,7 +268,7 @@ h1{min-height:3.1em}
   <div class="sample-body">
     <h3>CI/CD with Jenkins for MuleSoft</h3><p>Automated build, test and deployment pipelines for integrations.</p>
     <div><span class="tag sm">Jenkins</span><span class="tag sm">CI/CD</span><span class="tag sm">Maven</span></div>
-    <div class="sample-actions"><button class="mini" onclick="openModal(12)">View Details</button></div>
+    <div class="sample-actions"><button class="mini" onclick="openModal(12)">Details</button></div>
   </div>
 </article>
 <article class="sample reveal" data-cat="MuleSoft">
@@ -250,7 +279,7 @@ h1{min-height:3.1em}
   <div class="sample-body">
     <h3>Batch Processing &amp; Scheduling</h3><p>High-volume records processed reliably, on schedule.</p>
     <div><span class="tag sm">MuleSoft Batch</span><span class="tag sm">Scheduling</span><span class="tag sm">Watermarking</span></div>
-    <div class="sample-actions"><button class="mini" onclick="openModal(13)">View Details</button></div>
+    <div class="sample-actions"><button class="mini" onclick="openModal(13)">Details</button></div>
   </div>
 </article>
 <article class="sample reveal" data-cat="API">
@@ -261,7 +290,7 @@ h1{min-height:3.1em}
   <div class="sample-body">
     <h3>API Security Policies</h3><p>OAuth, rate limiting and threat protection at the gateway.</p>
     <div><span class="tag sm">API Manager</span><span class="tag sm">OAuth 2.0</span><span class="tag sm">Rate Limiting</span></div>
-    <div class="sample-actions"><button class="mini" onclick="openModal(14)">View Details</button></div>
+    <div class="sample-actions"><button class="mini" onclick="openModal(14)">Details</button></div>
   </div>
 </article>
 </div></section>
@@ -276,8 +305,32 @@ h1{min-height:3.1em}
 <span class="tag">MuleSoft Anypoint</span><span class="tag">DataWeave</span><span class="tag">API Manager</span><span class="tag">REST / RAML</span><span class="tag">API-led Connectivity</span><span class="tag">Salesforce CDP</span><span class="tag">GraphQL</span><span class="tag">Java</span><span class="tag">Node.js</span><span class="tag">Angular</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Jenkins</span><span class="tag">Git</span><span class="tag">Agile / Scrum</span>
 </section>
 <section class="reveal"><h2>Education</h2><div class="card"><h3>🎓 B.Tech, Computer Science &amp; Engineering</h3><p>G.H. Raisoni University · Graduated 2021</p></div></section>
-<section id="contact" class="cta reveal"><h2>Let's build something reliable 🚀</h2><p>Available for part-time freelance &amp; contract MuleSoft / API integration work.</p>
-<a class="btn" href="mailto:matesuraj8@gmail.com">matesuraj8@gmail.com</a></section>
+<section id="contact" class="cta reveal">
+<span class="badge">● Available for freelance &amp; contract work</span>
+<h2>Let's build something <span class="grad">reliable</span> 🚀</h2>
+<p class="contact-lead">Have a MuleSoft integration, an API to design, or a full-stack build in mind? Tell me what you're working on and let's talk.</p>
+<div class="contact-grid">
+  <div class="contact-card">
+    <div class="contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5zm2.3.5L12 12l7.7-6.5H4.3zM20 7.4l-8 6.8-8-6.8V19h16V7.4z"/></svg></div>
+    <h3>Email</h3>
+    <p><span class="contact-value">matesuraj8@gmail.com</span><br>Best for project enquiries and contract work.</p>
+    <a class="contact-btn" href="mailto:matesuraj8@gmail.com">Send Email →</a>
+  </div>
+  <div class="contact-card">
+    <div class="contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.24 8.16h4.52V23H.24V8.16zM8.34 8.16h4.33v2.03h.06c.6-1.14 2.08-2.34 4.28-2.34 4.58 0 5.42 3.01 5.42 6.93V23h-4.52v-7.23c0-1.72-.03-3.94-2.4-3.94-2.4 0-2.77 1.88-2.77 3.82V23H8.34V8.16z"/></svg></div>
+    <h3>LinkedIn</h3>
+    <p><span class="contact-value">suraj-mate-308754176</span><br>Connect for roles, referrals and professional updates.</p>
+    <a class="contact-btn ghost" href="https://www.linkedin.com/in/suraj-mate-308754176" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
+  </div>
+  <div class="contact-card">
+    <div class="contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path fill="none" d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg></div>
+    <h3>GitHub</h3>
+    <p><span class="contact-value">github.com/Surajmate</span><br>Live demo projects and source code from the samples above.</p>
+    <a class="contact-btn ghost" href="https://github.com/Surajmate" target="_blank" rel="noopener">View GitHub ↗</a>
+  </div>
+</div>
+<div class="contact-meta"><span><i></i>Nagpur, India</span><span><i></i>Part-time freelance &amp; contract</span><span><i></i>MuleSoft · API Integration · Full-Stack</span></div>
+</section>
 <footer>© 2026 Suraj Mate · Nagpur, India · Built with ❤️ and clean APIs</footer>
 </main>
 
@@ -291,7 +344,7 @@ h1{min-height:3.1em}
 <h4>What I Built</h4><p id="m-approach"></p>
 <h4>Tech</h4><div id="m-tech"></div>
 <div class="result" id="m-result"></div>
-<div id="m-live" style="margin-top:24px"></div>
+<div id="m-live" class="modal-actions"></div>
 </div></div></div>
 
 <script>
@@ -304,7 +357,7 @@ document.getElementById('m-problem').textContent=s.problem;
 document.getElementById('m-approach').textContent=s.approach;
 document.getElementById('m-tech').innerHTML=s.tech.map(t=>'<span class="tag sm">'+t+'</span>').join('');
 document.getElementById('m-result').textContent='Result: '+s.result;
-document.getElementById('m-live').innerHTML=(s.live?'<a class="btn" style="margin:0" href="'+s.live+'" target="_blank" rel="noopener">Open Live Demo ↗</a>':'')+(s.repo?'<a class="btn ghost" style="margin:0 0 0 10px" href="'+s.repo+'" target="_blank" rel="noopener">View Code on GitHub ↗</a>':'');
+document.getElementById('m-live').innerHTML=(s.live?'<a class="btn" href="'+s.live+'" target="_blank" rel="noopener">Live Demo ↗</a>':'')+(s.repo?'<a class="btn ghost" href="'+s.repo+'" target="_blank" rel="noopener">GitHub ↗</a>':'');
 document.getElementById('modal').classList.add('open');document.body.style.overflow='hidden';}
 function closeModal(){document.getElementById('modal').classList.remove('open');document.body.style.overflow='';}
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
