@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600">
+<rect width="960" height="600" fill="#060b16"/><rect x="28" y="24" width="904" height="552" rx="22" fill="#0a1120" stroke="#ffffff" stroke-opacity=".15"/>
+<rect x="28" y="24" width="904" height="52" rx="22" fill="#0f172a"/>
+<circle cx="60" cy="50" r="8" fill="#f87171"/><circle cx="90" cy="50" r="8" fill="#fbbf24"/><circle cx="120" cy="50" r="8" fill="#4ade80"/>
+<text x="64" y="130" font-family="Arial" font-size="26" font-weight="bold" fill="#eef2f8">Suraj<tspan fill="#fbbf24">.Mate</tspan></text>
+<text x="64" y="196" font-family="Arial" font-size="17" font-weight="bold" fill="#fbbf24">DEVOPS</text>
+<foreignObject x="64" y="216" width="560" height="180"><div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Arial;color:#eef2f8;font-size:42px;font-weight:bold;line-height:1.15">CI/CD with Jenkins for MuleSoft</div></foreignObject>
+<foreignObject x="64" y="400" width="540" height="90"><div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Arial;color:#a9b6c9;font-size:20px;line-height:1.4">Automated build, test and deployment pipelines for integrations.</div></foreignObject>
+<rect x="660" y="170" width="240" height="330" rx="18" fill="#ffffff" fill-opacity=".06" stroke="#fbbf24"/>
+<text x="780" y="345" text-anchor="middle" font-family="Arial" font-size="22" font-weight="bold" fill="#fbbf24">DevOps</text>
+</svg>
